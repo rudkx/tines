@@ -1,5 +1,5 @@
 Tines
-Copyright 2026 [YOUR NAME]
+Copyright 2026 Mark Lacey
 
 The samples, the instrument and the preset are licensed under
 the Creative Commons Attribution-NonCommercial 4.0 International license
