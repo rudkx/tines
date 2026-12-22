@@ -1,0 +1,1342 @@
+version = 9
+category = 'KEYS'
+tags = ['BRIGHT']
+
+[parameters]
+arp_enabled = '0'
+arp_speed = '13'
+arp_note_length = '14'
+arp_mode = '0'
+arp_range = '1'
+arp_seq_length = '16'
+arp_step_1_enabled = '1'
+arp_step_2_enabled = '1'
+arp_step_3_enabled = '1'
+arp_step_4_enabled = '1'
+arp_step_5_enabled = '1'
+arp_step_6_enabled = '1'
+arp_step_7_enabled = '1'
+arp_step_8_enabled = '1'
+arp_step_9_enabled = '1'
+arp_step_10_enabled = '1'
+arp_step_11_enabled = '1'
+arp_step_12_enabled = '1'
+arp_step_13_enabled = '1'
+arp_step_14_enabled = '1'
+arp_step_15_enabled = '1'
+arp_step_16_enabled = '1'
+arp_step_1_offset = '0'
+arp_step_2_offset = '0'
+arp_step_3_offset = '0'
+arp_step_4_offset = '0'
+arp_step_5_offset = '0'
+arp_step_6_offset = '0'
+arp_step_7_offset = '0'
+arp_step_8_offset = '0'
+arp_step_9_offset = '0'
+arp_step_10_offset = '0'
+arp_step_11_offset = '0'
+arp_step_12_offset = '0'
+arp_step_13_offset = '0'
+arp_step_14_offset = '0'
+arp_step_15_offset = '0'
+arp_step_16_offset = '0'
+lfo1_speed = '32'
+lfo1_multiplier = '1'
+lfo1_destination = ''
+lfo1_depth = '0'
+lfo1_waveform = 'Sine'
+lfo1_start_phase = '0'
+lfo1_trig_mode = 'Free'
+lfo1_fade = '0'
+lfo1_smoothing = '0'
+lfo2_speed = '32'
+lfo2_multiplier = '3'
+lfo2_destination = ''
+lfo2_depth = '0'
+lfo2_waveform = 'Triangle'
+lfo2_start_phase = '0'
+lfo2_trig_mode = 'Free'
+lfo2_fade = '0'
+lfo2_smoothing = '0'
+pitchbend_mod1_destination = ''
+pitchbend_mod2_destination = ''
+pitchbend_mod3_destination = ''
+pitchbend_mod4_destination = ''
+pitchbend_mod5_destination = 'gen_multi_tune'
+pitchbend_mod1_depth = '0'
+pitchbend_mod2_depth = '0'
+pitchbend_mod3_depth = '0'
+pitchbend_mod4_depth = '0'
+pitchbend_mod5_depth = '0.016666668'
+aftertouch_mod1_destination = ''
+aftertouch_mod2_destination = ''
+aftertouch_mod3_destination = ''
+aftertouch_mod4_destination = ''
+aftertouch_mod5_destination = ''
+aftertouch_mod1_depth = '0'
+aftertouch_mod2_depth = '0'
+aftertouch_mod3_depth = '0'
+aftertouch_mod4_depth = '0'
+aftertouch_mod5_depth = '0'
+modwheel_mod1_destination = ''
+modwheel_mod2_destination = ''
+modwheel_mod3_destination = ''
+modwheel_mod4_destination = ''
+modwheel_mod5_destination = ''
+modwheel_mod1_depth = '0'
+modwheel_mod2_depth = '0'
+modwheel_mod3_depth = '0'
+modwheel_mod4_depth = '0'
+modwheel_mod5_depth = '0'
+breath_control_mod1_destination = ''
+breath_control_mod2_destination = ''
+breath_control_mod3_destination = ''
+breath_control_mod4_destination = ''
+breath_control_mod5_destination = ''
+breath_control_mod1_depth = '0'
+breath_control_mod2_depth = '0'
+breath_control_mod3_depth = '0'
+breath_control_mod4_depth = '0'
+breath_control_mod5_depth = '0'
+fx1_machine = '0'
+fx2_machine = '0'
+midi_machine = '0'
+gen_machine = '1'
+gen_portamento_enabled = '0'
+gen_portamento_time = '0.5'
+gen_unison_voices = '1'
+gen_unison_detune = '0.503937'
+gen_unison_spread = '0.503937'
+gen_multi_poly_mode = '0'
+gen_multi_note_priority = '0'
+gen_multi_reuse_voices = '0'
+gen_multi_octave = '0'
+gen_multi_velocity_curve = '1'
+gen_multi_filter_routing = '5'
+gen_multi_tune = '0.5'
+gen_multi_vibrato_depth = '0'
+gen_multi_vibrato_speed = '0.37795275'
+gen_multi_vibrato_fade = '0.5'
+gen_multi_overdrive = '0'
+gen_multi_base = '0'
+gen_multi_width = '1'
+gen_multi_filter_type = '0'
+gen_multi_filter_frequency = '1'
+gen_multi_filter_resonance = '0'
+gen_multi_filter_env_delay = '0'
+gen_multi_filter_env_attack = '0'
+gen_multi_filter_env_decay = '0.503937'
+gen_multi_filter_env_sustain = '0'
+gen_multi_filter_env_release = '0.503937'
+gen_multi_filter_env_depth = '0.5'
+gen_multi_filter_env_reset = '0'
+gen_multi_filter_stereo_spread = '0.5'
+gen_multi_filter_key_tracking = '0'
+gen_multi_amp_mode = '2'
+gen_multi_amp_env_attack = '0'
+gen_multi_amp_env_hold = '0'
+gen_multi_amp_env_decay = '0.503937'
+gen_multi_amp_env_sustain = '1'
+gen_multi_amp_env_release = '0.2519685'
+gen_multi_amp_env_reset = '1'
+gen_multi_volume = '0.86614174'
+gen_multi_pan = '0.503937'
+gen_multi_lfo1_speed = '0.75'
+gen_multi_lfo1_multiplier = '1'
+gen_multi_lfo1_fade = '0.5'
+gen_multi_lfo1_wave = 'Sine'
+gen_multi_lfo1_start_phase = '0'
+gen_multi_lfo1_smoothing = '0'
+gen_multi_lfo1_trig_mode = 'Free'
+gen_multi_lfo1_destination = '0'
+gen_multi_lfo1_depth = '0.5'
+gen_multi_lfo2_speed = '0.75'
+gen_multi_lfo2_multiplier = '3'
+gen_multi_lfo2_fade = '0.5'
+gen_multi_lfo2_wave = 'Triangle'
+gen_multi_lfo2_start_phase = '0'
+gen_multi_lfo2_smoothing = '0'
+gen_multi_lfo2_trig_mode = 'Free'
+gen_multi_lfo2_destination = '0'
+gen_multi_lfo2_depth = '0.5'
+gen_multi_mod_env_delay = '0'
+gen_multi_mod_env_attack = '0'
+gen_multi_mod_env_decay = '0.503937'
+gen_multi_mod_env_sustain = '0'
+gen_multi_mod_env_release = '0.503937'
+gen_multi_mod_env_reset = '0'
+gen_multi_mod_env_destination = '0'
+gen_multi_mod_env_depth = '0.5'
+gen_multi_keytrack_destination_0 = '0'
+gen_multi_keytrack_destination_1 = '0'
+gen_multi_keytrack_destination_2 = '0'
+gen_multi_keytrack_destination_3 = '0'
+gen_multi_keytrack_depth_0 = '0.5'
+gen_multi_keytrack_depth_1 = '0.5'
+gen_multi_keytrack_depth_2 = '0.5'
+gen_multi_keytrack_depth_3 = '0.5'
+gen_multi_velocity_destination_0 = '0'
+gen_multi_velocity_destination_1 = '0'
+gen_multi_velocity_destination_2 = '0'
+gen_multi_velocity_destination_3 = '0'
+gen_multi_velocity_depth_0 = '0.5'
+gen_multi_velocity_depth_1 = '0.5'
+gen_multi_velocity_depth_2 = '0.5'
+gen_multi_velocity_depth_3 = '0.5'
+
+[parameters.gen_multi_mapping_slot]
+version = 0
+name = 'tines'
+
+[[parameters.gen_multi_mapping_slot.key-zones]]
+pitch = 48
+key-center = 48.0
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.4549019932746887
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.5960784554481506
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.6745098233222961
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.760784387588501
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8156863451004028
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8784314393997192
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.9803922176361084
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones]]
+pitch = 50
+key-center = 50.0
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.4549019932746887
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.5960784554481506
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.6745098233222961
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.760784387588501
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8156863451004028
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8784314393997192
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.9803922176361084
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_D3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones]]
+pitch = 52
+key-center = 52.0
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.4549019932746887
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.5960784554481506
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.6745098233222961
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.760784387588501
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8156863451004028
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8784314393997192
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.9803922176361084
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_E3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones]]
+pitch = 53
+key-center = 53.0
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.4549019932746887
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.5960784554481506
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.6745098233222961
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.760784387588501
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8156863451004028
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8784314393997192
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.9803922176361084
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_F3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones]]
+pitch = 55
+key-center = 55.0
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.4549019932746887
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.5960784554481506
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.6745098233222961
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.760784387588501
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8156863451004028
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8784314393997192
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.9803922176361084
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_G3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones]]
+pitch = 57
+key-center = 57.0
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.4549019932746887
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.5960784554481506
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.6745098233222961
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.760784387588501
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8156863451004028
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8784314393997192
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.9803922176361084
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_A3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones]]
+pitch = 59
+key-center = 59.0
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.4549019932746887
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.5960784554481506
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.6745098233222961
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.760784387588501
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8156863451004028
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8784314393997192
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.9803922176361084
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_B3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones]]
+pitch = 60
+key-center = 60.0
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.4549019932746887
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.5960784554481506
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.6745098233222961
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.760784387588501
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8156863451004028
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.8784314393997192
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers]]
+velocity = 0.9803922176361084
+strategy = 'RandomNoRepeat'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[parameters.gen_multi_mapping_slot.key-zones.velocity-layers.sample-slots]]
+sample = '/mnt/sdcard/User/Multi-sampled Instruments/tines/tine_C4_layer6_hit3.wav'
+loop-mode = 'Off'

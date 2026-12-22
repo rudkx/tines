@@ -1,0 +1,1155 @@
+# ELEKTRON MULTI-SAMPLE MAPPING FORMAT
+version = 0
+name = 'tines'
+
+[[key-zones]]
+pitch = 48
+key-center = 48.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.45669291
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.59842520
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.67716535
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.76377953
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.81889764
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.88188976
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.98425197
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones]]
+pitch = 50
+key-center = 50.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.45669291
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.59842520
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.67716535
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.76377953
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.81889764
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.88188976
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.98425197
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_D3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones]]
+pitch = 52
+key-center = 52.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.45669291
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.59842520
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.67716535
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.76377953
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.81889764
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.88188976
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.98425197
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_E3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones]]
+pitch = 53
+key-center = 53.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.45669291
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.59842520
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.67716535
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.76377953
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.81889764
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.88188976
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.98425197
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_F3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones]]
+pitch = 55
+key-center = 55.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.45669291
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.59842520
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.67716535
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.76377953
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.81889764
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.88188976
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.98425197
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_G3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones]]
+pitch = 57
+key-center = 57.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.45669291
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.59842520
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.67716535
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.76377953
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.81889764
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.88188976
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.98425197
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_A3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones]]
+pitch = 59
+key-center = 59.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.45669291
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.59842520
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.67716535
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.76377953
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.81889764
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.88188976
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.98425197
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_B3_layer6_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones]]
+pitch = 60
+key-center = 60.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.45669291
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer0_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer0_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer0_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer0_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.59842520
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer1_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer1_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer1_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer1_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.67716535
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer2_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer2_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer2_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer2_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.76377953
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer3_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer3_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer3_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer3_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.81889764
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer4_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer4_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer4_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer4_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.88188976
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer5_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer5_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer5_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer5_hit3.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers]]
+velocity = 0.98425197
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer6_hit0.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer6_hit1.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer6_hit2.wav'
+loop-mode = 'Off'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tine_C4_layer6_hit3.wav'
+loop-mode = 'Off'
