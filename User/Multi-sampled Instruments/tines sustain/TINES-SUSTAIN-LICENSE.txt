@@ -1,0 +1,14 @@
+Tines Sustained
+Copyright 2026 Mark Lacey
+
+The samples, the instrument and the preset are licensed under
+the Creative Commons Attribution-NonCommercial 4.0 International license
+(CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Credit: "Tines Sustained" by Mark Lacey (https://github.com/rudkx)
+
+As an additional permission, you may use the sounds in your own musical works,
+including commercial releases, without credit. You may not sell or redistribute
+the samples themselves commercially, whether on their own or as part of a
+sample pack, sound library, preset or instrument.

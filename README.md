@@ -1,19 +1,20 @@
-# Tines
+# Tines and Tines Sustained
 
-A multi-sampled instrument for the Elektron Tonverk, recorded from vibrating
+Multi-sampled instruments for the Elektron Tonverk, recorded from vibrating
 steel tines.
 
 - 8 tines, C to C (natural notes)
-- 7 velocity layers with 4 round robins each: 224 samples
+- Multiple velocity layers. The unsustained hits have 4 round robins each.
 - Mono WAV, 48 kHz, 24-bit
 
 ## Contents
 
 The folders mirror the Tonverk's SD card:
 
-- `User/Multi-sampled Instruments/tines/`: the samples and `tines.elmulti`, the
-  instrument for the Multi Player machine
-- `User/Presets/TINES.tvpst`: a ready-to-play preset that uses the instrument
+- `User/Multi-sampled Instruments/tines/`: the samples and `tines.elmulti`
+- `User/Multi-sampled Instruments/tines sustain/`: the samples and `tines sustain.elmulti`
+- `User/Presets/TINES.tvpst`: Preset for playing the percussive no-sustain instrument
+- `User/Presets/TINES.tvpst`: Preset for playing the instrument with sustain
 
 ## Install
 
@@ -21,7 +22,7 @@ The folders mirror the Tonverk's SD card:
 2. Copy the `tines` folder into `User/Multi-sampled Instruments` on the card.
 3. Copy `TINES.tvpst` into `User/Presets` on the card.
 4. Eject the card on the computer and leave USB disk mode.
-5. Press PRESET and load `TINES`.
+5. Press PRESET and load `TINES` or `TINES SUSTAIN`.
 
 **Don't drag the whole `User` folder onto the card.** Your computer may replace
 the card's own `User` folder, deleting your projects, presets and samples.
@@ -30,7 +31,9 @@ Keep the `tines` folder's name and location as they are. The preset looks for
 its samples there.
 
 To use the instrument without the preset, press FUNC + SRC, choose Multi Player
-and select `tines`. Then press FUNC + AMP and set VELOCITY TO VOL to LOG or LIN.
+and select `tines` or `tines sustain`. 
+
+Then press FUNC + AMP and set VELOCITY TO VOL to LOG or LIN.
 
 ## License
 
